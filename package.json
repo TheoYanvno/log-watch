@@ -1,0 +1,10 @@
+{
+  "name": "logwatch-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The LogWatch dashboard.",
+  "scripts": { "build": "node web/build.mjs" },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}
